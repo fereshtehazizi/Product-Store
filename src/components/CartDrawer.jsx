@@ -4,7 +4,7 @@ import {
   increaseQty,
   decreaseQty,
   removeFromCart,
-} from "../features/cartslice";
+} from "../features/cartSlice";
 import { showToast } from "../features/toastSlice";
 
 import CloseIcon from "@mui/icons-material/Close";
