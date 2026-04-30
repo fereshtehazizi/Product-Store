@@ -31,4 +31,3 @@ A simple and modern product store web application where users can browse product
 
 ![Home](./public/screenshot.JPG)
 ![Cart](./public/screenshot1.JPG)
-![Demo](./public/demo.mp4)
