@@ -1,5 +1,5 @@
 import { useDispatch } from "react-redux";
-import { addToCart } from "../features/cartslice";
+import { addToCart } from "../features/cartSlice";
 import { showToast } from "../features/toastSlice";
 
 export default function ProductCard({ product, onView }) {
