@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .bg-main {
+    background-color: #0A0B0F;
+  }
+
+  .bg-surface {
+    background-color: #111217;
+  }
+
+  .text-main {
+    color: #F0F4F5;
+  }
+
+  .text-muted {
+    color: #9BA0AB;
+  }
+
+  .accent {
+    background-color: #390007;
+  }
+
+  .border-main {
+    border-color: #1E2028;
+  }
+}
