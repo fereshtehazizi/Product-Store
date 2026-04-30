@@ -1,16 +1,34 @@
-# React + Vite
+# Product Store App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and modern product store web application where users can browse products, search for specific items, filter products by category, and add items to a shopping cart. The app focuses on a clean UI and smooth user experience.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Browse available products
+- Add products to cart
+- Search for products
+- Filter products by category
+- Responsive design for different screen sizes
+  
+## Tools & Libraries Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- Redux Toolkit
+- Reducers & Slices
+- Material UI (MUI)
+- Tailwind CSS
 
-## Expanding the ESLint configuration
+  ```
+  git clone https://github.com/fereshtehazizi/Product-Store.git
+  cd product-store-app
+  npm install
+  npm run dev
+  Open in your browser: http://localhost:5173
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+  ---
+
+
+![Home](./public/screenshot.JPG)
+![Cart](./public/screenshot1.JPG)
+![Demo](./public/demo.mp4)
