@@ -1,4 +1,4 @@
-import { useProducts } from "../hooks/useproducts";
+import { useProducts } from "../hooks/useProducts";
 import ProductCard from "../components/ProductCard";
 import ProductDetails from "./ProductDetails";
 import SkeletonGrid from "../components/SkeletonGrid";
